@@ -1,0 +1,10 @@
+{
+  "IDENTIFICACION": 12555555,
+  "NOMBRE_COMPLETO": "Juan Pérez",
+  "CORREO": "juan.perez@example.com",
+  "FECHA_NACIMIENTO": "1990-05-21",
+  "EDAD": "118",
+  "CIUDAD": "Bogotá",
+  "SEXO": "Masculino",
+  "DEPARTAMENTO": "Cundinamarca"
+}
